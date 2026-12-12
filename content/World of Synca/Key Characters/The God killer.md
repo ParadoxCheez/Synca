@@ -1,1 +1,3 @@
 Rumoured to be psychopath that claims that their goal is to kill all the Gods. People believe that he has already killed some Gods. But then again, how would we know.
+
+Was the one who sold the sword to [[Brigitta's Wands]] that contained the soul or essence of the God [[War]]. The account war gives is that he has a sword that revs up, you believe that is quite similar to the sword [[Jack Pebble]] built for [[Dennis Wollabear]]

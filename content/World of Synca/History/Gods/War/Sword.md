@@ -1,0 +1,1 @@
+A simple sword that contains the apparent essence of the God of War. They claim to have been seal in this sword by an individual with Charged Sword that was able to slice him down. But that's all we currently know.

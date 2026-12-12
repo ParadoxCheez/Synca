@@ -1,1 +1,1 @@
-A farmer who was a bit lost on his way to the Wetlands after his horse died, allegedly.
+A interesting adventurer who posed as a farmer who was a bit lost on his way to the Wetlands after his horse died. Dennis Wollabear appears to a strong individual who appears to have close ties to [[James Timely]] and [[Jack Pebble]], he owns a cat named [[Juniper]] who was formally apart of the Purrogative. He also appears to have swords that act distinctly similar to the [[The God killer]] who sealed [[War]] in a sword.
