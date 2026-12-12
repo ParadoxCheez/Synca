@@ -1,1 +1,1 @@
-Currently lost in the concept of Time.
+With quite a calm level headed attitude, Time is usually the mediator between [[James Timely]] and [[Zack Timely]]. Usually the ones that handles the behind the scene with the government and politics and the nice one of the three of them.
